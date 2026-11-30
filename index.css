@@ -1,0 +1,12 @@
+@font-face {
+  font-family: 'corbo';
+  src: url('./fonts/corbo.ttf') format('ttf');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+body {
+    font-family: 'corbo'
+}
