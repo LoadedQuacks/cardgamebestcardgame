@@ -71,3 +71,16 @@ h2 {
   z-index: 3;
 }
 
+img {
+  height: 95%;
+  width: 95%;
+  display: block;
+  margin: 0 auto;
+  padding-top: 15px;
+}
+
+#scard {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+}
